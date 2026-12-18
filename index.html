@@ -97,9 +97,9 @@ kbd{border:1px solid #444;font:12px var(--mono);padding:1px 5px;color:#999}#prin
 #dock button:hover{background:#ffffff12}#motionSettings{bottom:72px;right:18px;padding:18px 20px;width:276px;max-width:calc(100vw - 24px);border-radius:10px;z-index:50}
 #motionSettings label+label{display:block;margin-top:9px}#motionSettings select{margin:4px 0 4px;padding:5px 8px;min-height:31px;font-size:13px}
 .hero,.head{border:1px solid var(--line);position:relative;background:#050505;isolation:isolate}
-.hero{display:flex;align-items:center;min-height:354px;padding:52px 36px 50px;overflow:hidden;border-top:3px solid var(--navy)}
-#jet{position:absolute;inset:0 0 0 auto;width:58%;height:100%;z-index:0;cursor:grab;touch-action:none}
-#jet:active{cursor:grabbing}
+.hero{display:flex;align-items:center;min-height:354px;padding:52px 36px 50px;overflow:visible;border-top:3px solid var(--navy)}
+#jetStage{position:absolute;inset:0 0 0 auto;width:52%;height:100%;z-index:0;cursor:grab;touch-action:none}
+#jetStage:active{cursor:grabbing}
 .hero-copy{position:relative;z-index:1;pointer-events:none}.hero-copy a,.hero-copy button{pointer-events:auto}
 .rail button.mini-act{border:0;background:transparent;padding:2px 6px;min-height:0;font-size:11px;letter-spacing:.08em;color:#bbb;cursor:pointer}
 .rail button.mini-act:hover{color:#fff;background:#ffffff12}
@@ -161,10 +161,11 @@ select{margin:4px 0 14px;width:100%}dialog{border:1px solid #464646;padding:0;ba
 dialog::backdrop{background:#000c;backdrop-filter:blur(6px)}.bar{height:54px;padding:0 10px;gap:8px;flex-wrap:nowrap}.bar strong{font:14px var(--mono);margin-right:auto}#paper{height:calc(100% - 54px);overflow:auto;text-align:center}#paper img{height:100%;width:100%;object-fit:contain;display:block}#paper.big img{height:auto;width:max(100%,1040px);max-width:none}
 #results .hit{padding:14px 18px;margin:10px 0;font-size:15px}#results .hit .pageid{margin-right:14px}.hit p{font-size:13px;color:#aaa}
 @media(max-width:1020px){.brand small{display:none}.main{padding-inline:24px}.hero{padding-inline:24px}.topbar{padding:0 12px;gap:8px}.brand{font-size:17px}.language-switch button{padding-inline:9px}.tiles3{grid-template-columns:1fr}.tiles3 a{gap:6px}}
-@media(max-width:815px){#print{display:none}#menu span{font-size:12px}.chapter-tile{padding:15px;gap:10px}#jet{width:50%}.lab{grid-template-columns:1fr}.chapter-tile h3{font-size:16px}}
-@media(max-width:720px){:root{--topbar-h:94px}.topbar{display:grid;grid-template-columns:1fr auto;grid-template-rows:42px 38px;gap:0 7px;padding:2px 12px 9px}.brand{grid-area:1/1;align-self:center;font-size:16px}#menu{grid-area:1/2;padding:0 2px;justify-self:end}.search{grid-area:2/1;width:100%}.language-switch{grid-area:2/2}.language-switch button{padding-inline:8px}kbd{display:none}.main{padding:calc(var(--topbar-h) + 15px) 13px 80px}.hero{padding:48px 18px 58px;align-items:start;min-height:0;flex-direction:column}.hero h1{font-size:34px}.hero p{font-size:13px;margin:9px 0 15px}.hero .btn{font-size:12px;padding:8px 12px;gap:8px}#jet{position:relative;width:100%;height:auto;aspect-ratio:1.95;z-index:0}.rail{font-size:9px;height:auto;min-height:32px;line-height:1.35;letter-spacing:.04em;padding:5px 17px;gap:2px 10px;flex-wrap:wrap}.chapter-tiles,body[data-lang=both] .reading{grid-template-columns:1fr;gap:10px}.section{margin:21px 0 12px}.section h2{font-size:18px}.section .micro{font-size:10px}.head,article,.panel,.task{padding:16px!important}article h2{font-size:20px}.reading p,.task p,.task li,.panel>p{font-size:15px}.head h1{font-size:25px}.edge{font-size:11px;letter-spacing:.025em}.math{font-size:13px;padding-inline:5px}.lab{gap:16px}.topics a{font-size:12px}#dock{right:10px;bottom:10px}.katex{overflow-wrap:normal}.bar button{padding:6px 9px}.bar strong{font-size:11px}.actions{gap:7px}.btn{padding:7px 10px}}
+@media(max-width:815px){#print{display:none}#menu span{font-size:12px}.chapter-tile{padding:15px;gap:10px}#jetStage{width:50%}.lab{grid-template-columns:1fr}.chapter-tile h3{font-size:16px}}
+@media(max-width:720px){:root{--topbar-h:94px}.topbar{display:grid;grid-template-columns:1fr auto;grid-template-rows:42px 38px;gap:0 7px;padding:2px 12px 9px}.brand{grid-area:1/1;align-self:center;font-size:16px}#menu{grid-area:1/2;padding:0 2px;justify-self:end}.search{grid-area:2/1;width:100%}.language-switch{grid-area:2/2}.language-switch button{padding-inline:8px}kbd{display:none}.main{padding:calc(var(--topbar-h) + 15px) 13px 80px}.hero{padding:48px 18px 58px;align-items:start;min-height:0;flex-direction:column}.hero h1{font-size:34px}.hero p{font-size:13px;margin:9px 0 15px}.hero .btn{font-size:12px;padding:8px 12px;gap:8px}#jetStage{position:relative;width:100%;height:auto;aspect-ratio:1.68;z-index:0}.rail{font-size:9px;height:auto;min-height:32px;line-height:1.35;letter-spacing:.04em;padding:5px 17px;gap:2px 10px;flex-wrap:wrap}.chapter-tiles,body[data-lang=both] .reading{grid-template-columns:1fr;gap:10px}.section{margin:21px 0 12px}.section h2{font-size:18px}.section .micro{font-size:10px}.head,article,.panel,.task{padding:16px!important}article h2{font-size:20px}.reading p,.task p,.task li,.panel>p{font-size:15px}.head h1{font-size:25px}.edge{font-size:11px;letter-spacing:.025em}.math{font-size:13px;padding-inline:5px}.lab{gap:16px}.topics a{font-size:12px}#dock{right:10px;bottom:10px}.katex{overflow-wrap:normal}.bar button{padding:6px 9px}.bar strong{font-size:11px}.actions{gap:7px}.btn{padding:7px 10px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 .theme-snap *{transition:none!important}
+@media(max-width:720px){.task li .tag{padding-inline-end:.5em;text-wrap:balance}}
 @media print{body{background:white;color:black}.main,.topbar,#sky,#dock,#drawer,#motionSettings,#veil,dialog{display:none!important}#printBody{display:block!important}#printBody section{break-inside:avoid;margin:16px 0}#printBody h2{font-size:17px}#printBody p{font:11pt/1.6 var(--book)}.katex-display{overflow:visible;font-size:10pt}}
 .flexeq{display:flex;flex-wrap:wrap;gap:2px 22px;justify-content:center;align-items:center}.flexeq>.katex-display{max-width:100%;margin:2px 0}.lab .row button{font-size:12px;padding:6px 9px}.lab .row{gap:6px}.source{font-family:var(--mono)}.chapter-tiles,.tiles3{align-items:stretch}.hero-copy{max-width:51%}@media(max-width:720px){.hero-copy{max-width:100%}.flexeq{font-size:12px}}
 
@@ -210,7 +211,18 @@ html[data-theme=light] #links a:hover{background:rgba(32,40,57,.07)}
 html[data-theme=light] #links a.current{background:var(--tone-soft);color:#161b26}
 html[data-theme=light] .legend,html[data-theme=light] #status{color:#655c4e;border-top-color:#dfd6c0}
 html[data-theme=light] .hero,html[data-theme=light] .head{background:rgba(255,253,248,.93);border-color:#cfc5ae;box-shadow:2px 2px 0 rgba(230,220,195,.75)}
-html[data-theme=light] .hero{border-top:3px solid var(--navy)}
+html[data-theme=light] .hero,.hero{background:transparent;border-inline:0;border-bottom:0;box-shadow:none;border-top:2px solid var(--navy)}
+#jet{pointer-events:none;position:absolute;display:block;max-width:none}
+.rail{z-index:2;pointer-events:none}
+.rail button{pointer-events:auto}
+.hero-copy,.rail,.section,.resume{text-shadow:0 0 5px var(--paper),0 0 10px var(--paper)}
+.hero-copy .btn,.rail button{text-shadow:none}
+#showFlight .collapse,.flight-view #showFlight .expand{display:none}
+.flight-view #showFlight .collapse{display:block}
+.flight-view .main,.flight-view .topbar{visibility:hidden}
+html.flight-view{overflow:hidden}
+.flight-view #dock #showFlight{color:var(--navy);background:var(--navy-soft)}
+@media(max-width:720px){#jetStage{margin-top:12px}.hero{padding-inline:10px}.rail{padding-inline:10px}.hero-copy{padding-inline:6px}}
 html[data-theme=light] .head{border-left:4px solid var(--tone)}
 html[data-theme=light] .hero h1{color:#161b26}
 html[data-theme=light] .hero h1 span{color:#6d6455}
@@ -266,7 +278,7 @@ html[data-theme=light] :focus-visible{outline-color:var(--tone)}
 </header>
 <div id="veil"></div><aside id="drawer" inert aria-label="目录"><div class="edge">ZFAI <span>QAPQM</span></div><nav id="links"></nav><div id="status"></div></aside>
 <main class="main"><div class="chapter" id="view"></div><div class="chapter" id="results" hidden></div></main>
-<div id="dock"><button id="texToggle" title="切换粒子渲染风格 · Texture">DELOS</button><button id="pause" aria-label="暂停动效"></button><button id="themeToggle" aria-label="切换浅色纸面 / 深色夜间" title="切换浅色纸面 / 深色夜间"></button><button id="settings" aria-label="动效设置" title="动效设置"><svg width="17" height="17" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M5 2v7m0 4v5m10-16v3m0 4v9M2 9h6m4-4h6"/></svg></button></div>
+<div id="dock"><button id="texToggle" title="切换粒子渲染风格 · Texture">DELOS</button><button id="pause" aria-label="暂停动效"></button><button id="showFlight" aria-pressed="false" aria-label="只看飞行" title="只看飞行 · Plein ciel"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path class="expand" d="M4 9V4h5m6 0h5v5m0 6v5h-5M9 20H4v-5"/><path class="collapse" d="M9 4v5H4m11-5v5h5m0 6h-5v5m-6 0v-5H4"/></svg></button><button id="themeToggle" aria-label="切换浅色纸面 / 深色夜间" title="切换浅色纸面 / 深色夜间"></button><button id="settings" aria-label="动效设置" title="动效设置"><svg width="17" height="17" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M5 2v7m0 4v5m10-16v3m0 4v9M2 9h6m4-4h6"/></svg></button></div>
 <div id="motionSettings" hidden>
  <div class="edge" style="margin-bottom:10px"><span>3D 空中机队 · FLOTTE</span><span id="fleetCount">6</span></div>
  <label>渲染风格 · Texture<select id="texture"><option value="halftone">Delos 点阵 · Halftone</option><option value="dots">微点云 · Points</option><option value="ascii">字符点阵 · ASCII</option><option value="geo">几何微符 · Géométrie</option></select></label>
@@ -581,7 +593,7 @@ function section(title,meta='',tone=''){return '<div class="section"'+(tone?' da
 function head(title,caption,code){return '<div class="head"><div class="eyebrow"><a href="#home">← '+bi('复习总览','Accueil')+'</a>　 /　 '+code+'</div><h1>'+title+'</h1><p>'+caption+'</p></div>'}
 function topics(items){return '<div class="topics">'+items.map(([k,t])=>'<a href="#'+k+'">'+esc(t)+'</a>').join('')+'</div>'}
 function home(){
- return '<div class="hero"><div class="rail upper"><span>QAPQM &nbsp; / &nbsp; P2023</span><span>01 — 03 &nbsp; COURS</span></div><div class="hero-copy"><h1>Quel avion<br><span>pour quelle mission ?</span></h1><p>'+biSub('飞机与航空运输系统 · 中法期末复习','ZFAI P2023 · Révision bilingue')+'</p><div class="actions"><a class="btn prime" href="#fast">'+bi('最短复习路径','Parcours express')+' <b>→</b></a><a class="btn" href="#TD1">'+bi('从 TD 开始','Accéder aux TD')+'</a></div></div><canvas id="jet" role="img" aria-label="可拖拽旋转并点击切换机型的 3D 飞机粒子模型"></canvas><div class="rail lower"><span id="jetLabel">FIG. 01　/　BIRÉACTEUR TURBOFAN</span><span><button type="button" class="mini-act" id="nextJet" title="切换 3D 机型 · Changer d’avion">↻ 切换机型</button>　'+(pref.lang==='fr'?'3 cours · 4 TD · 102 pages':'3 讲 · 4 组 TD · 102 页')+'</span></div></div>'+
+ return '<div class="hero"><div class="rail upper"><span>QAPQM &nbsp; / &nbsp; P2023</span><span>01 — 03 &nbsp; COURS</span></div><div class="hero-copy"><h1>Quel avion<br><span>pour quelle mission ?</span></h1><p>'+biSub('飞机与航空运输系统 · 中法期末复习','ZFAI P2023 · Révision bilingue')+'</p><div class="actions"><a class="btn prime" href="#fast">'+bi('最短复习路径','Parcours express')+' <b>→</b></a><a class="btn" href="#TD1">'+bi('从 TD 开始','Accéder aux TD')+'</a></div></div><div id="jetStage"><canvas id="jet" role="img" aria-label="可拖拽旋转并点击切换机型的 3D 飞机粒子模型"></canvas></div><div class="rail lower"><span id="jetLabel">FIG. 01　/　BIRÉACTEUR TURBOFAN</span><span><button type="button" class="mini-act" id="nextJet" title="切换 3D 机型 · Changer d’avion">↻ '+(pref.lang==='fr'?'Modèle suivant':'切换机型')+'</button>　'+(pref.lang==='fr'?'3 cours · 4 TD · 102 pages':'3 讲 · 4 组 TD · 102 页')+'</span></div></div>'+
  resumeLink()+section(bi('按讲义复习','Cours magistraux'),'01 — 03　/　COURS','navy')+
  '<div class="tiles3">'+courses.map(([zh,fr,dz,df],i)=>tile('C'+(i+1),'0'+(i+1)+'　/　'+DB.docs[i].count+' P',bi(zh,fr),biSub(dz,df))).join('')+'</div>'+
  section(bi('按题型练习','Travaux dirigés'),'TRAVAUX DIRIGÉS　/　01 — 04','emerald')+'<div class="chapter-tiles">'+exercises.map(([a,b,dz,df],i)=>tile('TD'+(i+1),'T'+(i+1),a+' · '+b,biSub(dz,df))).join('')+'</div>'+
@@ -830,6 +842,7 @@ document.addEventListener('click',e=>{
 });
 view.oninput=e=>{if(e.target.hasAttribute('data-n'))updateLab(+e.target.closest('.panel').id.slice(3))};
 addEventListener('keydown',e=>{
+ if(soloFlight)return;
  if(viewer.open){if(e.key==='ArrowRight')$('#next').click();if(e.key==='ArrowLeft')$('#prev').click();return}
  if(e.key==='Escape'){drawerOpen(false);$('#motionSettings').hidden=true;if(!results.hidden)closeSearch();else find.blur()}
  if(e.key==='/'&&!['INPUT','TEXTAREA','SELECT'].includes(e.target.tagName)){e.preventDefault();find.focus();find.select()}
@@ -865,14 +878,16 @@ const FLEET_TYPES=[
 ];
 
 function makeAircraftCloud(kind,hero=true){
- const pts=[];
- // Ultra-dense Hero sampling for fine 2.4px Delos halftone lattice; crisp Fleet LOD for 3D airshow sky
- const d=hero?2.15:.58;
+ const pts=[],levers=[];
+ // The extra channel is the distance aft of a control surface's hinge.
+ // Keep the eight-float vertex layout shared with the morph buffer.
+ const d=hero?2.56:1.12;
  let seed=kind.split('').reduce((a,c)=>a*31+c.charCodeAt(0),hero?9137:3119);
  const rand=()=>((seed=Math.imul(seed,1664525)+1013904223>>>0)/4294967296);
- const push=(x,y,z,nx,ny,nz,s,part=0)=>{
+ const push=(x,y,z,nx,ny,nz,s,part=0,lever=0)=>{
   const L=Math.hypot(nx,ny,nz)||1;
   pts.push(x,y,z,nx/L,ny/L,nz/L,s,part);
+  levers.push(lever);
  };
 
  // 1. Lofted fuselage with crisp structural bulkhead rings, dorsal spine, belly keel & cockpit arch
@@ -903,15 +918,16 @@ function makeAircraftCloud(kind,hero=true){
    const u=i/rings,p=prof(u),p2=prof(Math.min(1,u+.012));
    const dx=p2.x-p.x||.01,dr=(p2.ry-p.ry)/dx;
    const nRing=Math.max(8,Math.round(segs*Math.max(.34,p.s)));
-   const isBulkhead=hero&&(i%7===0);
+   const isBulkhead=i%Math.round(d*3.6)===0;
    for(let j=0;j<nRing;j++){
     const a=(j+(i%2)*.5)/nRing*Math.PI*2;
     const ca=Math.cos(a),sa=Math.sin(a);
     const y=p.ry*ca,z=p.zc+p.rz*sa;
-    const isCockpit=p.x>xNose-noseLen*.86&&p.x<xNose-noseLen*.40&&sa>.20&&sa<.72;
-    const isSpine=sa>.92;
-    const isLine=Math.abs(sa-.14)<.09&&p.x<xNose-noseLen*.88&&p.x>xTail+tailLen*.82;
-    const shade=isCockpit?1.32:isSpine?1.16:isLine?1.14:isBulkhead?.96:(.70+.14*rand());
+    const isCockpit=p.x>xNose-noseLen*.90&&p.x<xNose-noseLen*.36&&sa>.20&&sa<.72;
+    const isSpine=Math.abs(sa)>.994;
+    const isLine=Math.abs(sa-.09)<.075&&p.x<xNose-noseLen&&p.x>xTail+tailLen*.90&&kind!=='light';
+    const window=isLine&&i%Math.round(1.65*d)<Math.ceil(.64*d);
+    const shade=isCockpit?(sa>.56||sa<.32||isBulkhead?1.43:.18):window?1.46:isSpine?1.22:isBulkhead?1.12:(.59+.16*rand());
     push(p.x,y,z,-dr,ca/Math.max(.02,p.ry/ry),sa/Math.max(.02,p.rz/rz),shade,isCockpit?4:0);
    }
   }
@@ -930,17 +946,19 @@ function makeAircraftCloud(kind,hero=true){
     const ch=cRoot+(cTip-cRoot)*u;
     const z0=zRoot+dihedral*u;
     const th=thick*(1-.56*u);
-    const isRib=hero&&(iu%6===0);
+    const isRib=iu%Math.round(3.3*d)===0;
     for(let iv=0;iv<=nv;iv++){
      const v=iv/nv;
      const x=xLE-ch*v;
-     const isLE=(iv===0),isTE=(iv===nv),isTip=(iu===nu),isSpar=hero&&(iv===Math.round(nv*.28)||iv===Math.round(nv*.72));
+     const isLE=(iv===0),isTE=(iv===nv),isTip=(iu===nu),isSpar=iv===Math.round(nv*.28)||iv===Math.round(nv*.72);
      const edge=isLE||isTE||isTip;
      const camber=Math.sin(v*Math.PI)*th;
-     const topS=isLE?1.26:edge?1.18:isSpar?1.02:isRib?.92:(.68+.14*rand());
-     push(x,y,z0+camber,isLE?.55:side*(xRootLE-xTipLE)*.12,-side*dihedral*.25,isLE?.82:1,topS,part);
-     if(hero&&!edge&&iv%2===1){
-      push(x,y,z0-camber*.45,0,0,-1,.54,part);
+     const topS=isLE?1.36:edge?1.24:isSpar?1.16:isRib?1.10:(.55+.15*rand());
+     const lever=(part===2||u>.56&&u<.965)?ch*Math.max(0,v-.72):0;
+     const slope=Math.cos(v*Math.PI)*th*Math.PI/ch;
+     push(x,y,z0+camber,isLE?.72:slope,-side*dihedral,isLE?.66:1,topS,part,lever);
+     if(!edge&&(iv%2===1||isSpar||isRib)){
+      push(x,y,z0-camber*.45,slope*.45,side*dihedral,-1,isSpar||isRib?1.11:.56,part,lever);
      }
     }
    }
@@ -974,15 +992,17 @@ function makeAircraftCloud(kind,hero=true){
     const xTE=xTail-.04*Math.sin(u*Math.PI);
     const ch=Math.max(.05,xLE-xTE);
     const th=.022*(1-.60*u);
-    const isRib=hero&&(iu%6===0);
+    const isRib=iu%Math.round(3.3*d)===0;
     for(let iv=0;iv<=nv;iv++){
      const v=iv/nv;
      const x=xLE-ch*v;
      const isLE=(iv===0),edge=isLE||iv===nv||iu===nu;
      const camber=Math.sin(v*Math.PI)*th;
-     const topS=isLE?1.28:edge?1.20:isRib?.95:(.68+.14*rand());
-     push(x,y,zRoot+camber,isLE?.45:0,0,1,topS,1);
-     if(hero&&!edge&&iv%2===1)push(x,y,zRoot-camber*.38,0,0,-1,.52,1);
+     const bone=isRib||iv===Math.round(nv*.32)||iv===Math.round(nv*.73);
+     const topS=isLE?1.35:edge?1.24:bone?1.12:(.55+.14*rand());
+     const lever=u>.1&&u<.95?Math.max(0,v-.78)*Math.min(.46,ch):0;
+     push(x,y,zRoot+camber,isLE?.65:0,0,1,topS,1,lever);
+     if(!edge&&(iv%2===1||bone))push(x,y,zRoot-camber*.38,0,0,-1,bone?1.11:.54,1,lever);
     }
    }
   }
@@ -1002,9 +1022,10 @@ function makeAircraftCloud(kind,hero=true){
     const v=iv/nv,x=xLE-ch*v;
     const isLE=(iv===0),edge=isLE||iv===nv||iu===nu;
     const half=Math.sin(v*Math.PI)*th;
-    const s=isLE?1.26:edge?1.18:.76;
-    push(x,half,z,isLE?.4:0,1,.12,s,2);
-    if(hero&&half>.002)push(x,-half,z,isLE?.4:0,-1,.12,s,2);
+    const s=isLE?1.30:edge?1.22:iv===Math.round(nv*.70)?1.13:.66;
+    const lever=u<.94?Math.max(0,v-.70)*ch:0;
+    push(x,half,z,isLE?.4:0,1,.12,s,8,lever);
+    if(half>.002)push(x,-half,z,isLE?.4:0,-1,.12,s,8,lever);
    }
   }
  }
@@ -1022,7 +1043,14 @@ function makeAircraftCloud(kind,hero=true){
      const isLip=(i===0||i===nr);
      for(let j=0;j<ns;j++){
       const a=j/ns*Math.PI*2;
-      push(x,yc+r*Math.cos(a),z0+r*Math.sin(a),i===0?.75:i===nr?-.5:0,Math.cos(a),Math.sin(a),isLip?1.28:.84,3);
+      push(x,yc+r*Math.cos(a),z0+r*Math.sin(a),i===0?.75:i===nr?-.5:0,Math.cos(a),Math.sin(a),isLip?1.36:.80,i===nr?9:3);
+     }
+    }
+    // Fan disc set back from the lip, with a spinner and radial vanes.
+    if(kind!=='turboprop'){
+     for(let j=0;j<12;j++)for(let k=0;k<=5;k++){
+      const a=j*Math.PI/6+k*.07,r=rad*k*.145;
+      push(x0-.014+k*.001,yc+r*Math.cos(a),z0+r*Math.sin(a),1,0,0,k===0?1.38:k===1?1.12:.48,3);
      }
     }
     if(pylonZ){
@@ -1039,19 +1067,21 @@ function makeAircraftCloud(kind,hero=true){
  function addProps(specs){
   const nb=hero?4:3;
   for(const [x0,y0,z0,rad] of specs){
-   push(x0+.02,y0,z0,1,0,0,1.25,5);
+   // Keep a blade on its own hub even as it passes the centreline.
+   const hub=y0===0?5:y0>0?6:7;
+   push(x0+.02,y0,z0,1,0,0,1.25,hub);
    const steps=Math.max(5,Math.round(10*d));
    for(let b=0;b<nb;b++){
     const baseA=b/nb*Math.PI*2;
     for(let k=1;k<=steps;k++){
      const r=rad*k/steps;
-     push(x0,y0+r*Math.cos(baseA),z0+r*Math.sin(baseA),1,0,0,1.18,5);
+     push(x0,y0+r*Math.cos(baseA),z0+r*Math.sin(baseA),1,0,0,1.22,hub);
     }
    }
    const ring=Math.max(12,Math.round(28*d));
    for(let j=0;j<ring;j++){
     const a=j/ring*Math.PI*2;
-    push(x0,y0+rad*Math.cos(a),z0+rad*Math.sin(a),1,0,0,.58,5);
+    push(x0,y0+rad*Math.cos(a),z0+rad*Math.sin(a),1,0,0,.58,hub);
    }
   }
  }
@@ -1099,11 +1129,377 @@ function makeAircraftCloud(kind,hero=true){
    }
   }
  }
- return new Float32Array(pts);
+ const cloud=new Float32Array(pts);
+ cloud.levers=new Float32Array(levers);
+ return cloud;
+}
+
+// World axes: X right, Y up, Z away from the viewer. Lengths at the focal
+// plane are in CSS pixels. Trails keep world coordinates until projection.
+let skyW=1,skyH=1,skyDpr=1,elapsed=0,lastNow=0,acc=0,frameId=0;
+let planes=[],pulses=[],airDust=[],soloFlight=false;
+let focal=1,unit=1,camX=0,camY=0;
+const skyPtr={x:0,y:0,active:false};
+const sat=x=>Math.max(0,Math.min(1,x));
+const blend=(a,b,t)=>a+(b-a)*t;
+function phase(a,b,u){const t=sat((u-a)/(b-a));return t*t*(3-2*t)}
+const PROGRAM=['climb','dive','roll','inverted','breakTurn','loop','hesitation','barrel','flyby'];
+const PILOTS=[
+ // start time, entry height, exit height, tempo, initial depth, final depth
+ [.09,.68,.36,1.00,1.04,.83], [.10,.33,.67,1.14,.78,1.52],
+ [.34,.20,.20,.84,1.52,1.32], [.52,.83,.83,1.01,1.14,1.06],
+ [.81,.44,.26,1.17,.81,1.64], [.27,.74,.74,.91,1.42,1.42],
+ [.05,.42,.42,1.08,1.19,.93], [.57,.55,.55,.93,1.38,1.1], [.75,.32,.32,.78,1.6,.87]
+];
+
+function seedDust(){
+ let s=4219;
+ const r=()=>((s=Math.imul(s,1664525)+1013904223>>>0)/4294967296);
+ airDust=Array.from({length:Math.round(Math.min(260,80+skyW*skyH/11000))},
+  ()=>({x:r()*skyW,y:r()*skyH,z:.2+r()*.8,v:5+r()*10}));
+}
+
+function makeAirshowPlane(kindIdx,slot,total,stagger=true){
+ const spec=FLEET_TYPES[Math.max(0,kindIdx)%FLEET_TYPES.length];
+ const p={id:slot+1,slot,kind:spec.id,spec,passCount:0,spin:slot,trail:[],trailTick:0};
+ planPass(p,stagger);
+ return p;
+}
+
+function planPass(p,opening=false){
+ const n=p.passCount,i=p.slot,style=PILOTS[i];
+ // Each pilot has a tempo, independent flight program and manoeuvre timing.
+ // Deterministic randomness keeps the choreography reproducible on resize.
+ let seed=(11939+(i+1)*183631+n*98411)>>>0;
+ const r=()=>((seed=Math.imul(seed,1664525)+1013904223>>>0)/4294967296);
+ p.dir=(i+n)%2?-1:1;
+ p.hand=r()<.5?-1:1;
+ p.maneuver=PROGRAM[(i+4*n)%PROGRAM.length];
+ const level=['inverted','roll','hesitation','barrel','loop'].includes(p.maneuver);
+ const high=.17+r()*.20,low=.65+r()*.18;
+ p.a=n===0?style[1]:p.maneuver==='loop'?low:p.maneuver==='climb'?low:p.maneuver==='dive'?high:.23+r()*.54;
+ p.b=n===0?style[2]:level?p.a:p.maneuver==='climb'?high:p.maneuver==='dive'?low:.18+r()*.63;
+ p.near=.76+r()*.22;p.far=1.37+r()*.38;
+ p.z0=n===0?style[4]:p.maneuver==='breakTurn'?p.near:r()<.5?p.far:p.near;
+ p.z1=n===0?style[5]:p.z0>1?p.near:p.far;
+ if(p.maneuver==='loop')p.z1=p.z0;
+ p.arc=(.08+r()*.14)*p.hand;
+ p.bank=p.hand*(.23+.38*r());
+ p.onset=.07+.25*r();p.duration=.32+.21*r();
+ p.halfStart=.04+r()*.16;p.halfEnd=.57+r()*.18;
+ p.pivot=.33+.34*r();
+ p.size=({widebody:1.12,light:.80,bizjet:.91}[p.kind]||1)*(.88+.2*r());
+ p.tempo=style[3]*(.9+.2*r())*(.73+.27*p.spec.speed);
+ p.burst=.16+.33*r();
+ p.u=opening?style[0]:-passPad(p);
+ p.trail.length=0;p.trailTick=0;
+ positionPlane(p);
+}
+
+function passPad(p){
+ return Math.max(.14,unit*1.68*p.size/(skyW*Math.min(p.z0,p.z1)));
+}
+
+function buildFleet(roster,count){
+ const mixed=[0,4,1,3,2,5,4,0,2];
+ const kind=FLEET_TYPES.findIndex(t=>t.id===roster);
+ const n=Math.max(4,Math.min(9,count||6));
+ planes=Array.from({length:n},(_,i)=>makeAirshowPlane(kind<0?mixed[i]:kind,i,n));
+ // Seed short, independent wakes. Changing the roster must not advance the
+ // hero clock, active morph or a different pilot's flight.
+ for(const p of planes){
+  const start=p.u;
+  for(let k=30;k>0;k--){
+   p.u=start-k*.033*advanceRate(p,start);
+   if(p.u < -passPad(p))continue;
+   positionPlane(p);recordTips(p,elapsed-k*.033);
+  }
+  p.u=start;positionPlane(p);
+ }
+ updateFleetLabel();
+}
+
+function updateFleetLabel(){
+ const el=$('#fleetCount');if(el)el.textContent=planes.length+' 架';
+}
+
+function loopRadius(p){
+ return Math.min(.205*skyH,.235*skyW,(p.a-.12)*skyH*.46)*p.z0;
+}
+
+function advanceRate(p,u){
+ const pass=5.9+Math.min(4,skyW/580);
+ const extra=p.maneuver==='loop'?TAU*loopRadius(p)/(skyW*p.z0):p.maneuver==='breakTurn'?.64:0;
+ const burst=phase(p.onset-.1,p.onset+.18,u)-phase(.65,.98,u);
+ return p.tempo*(1+p.burst*burst)/(pass*(1+extra));
+}
+
+// A manoeuvre is a world-space curve. Its tangent supplies pitch and heading,
+// including the backward, inverted part of a vertical loop.
+function flightPath(p,u){
+ const w=skyW,h=skyH,dir=p.dir;
+ const t=phase(p.onset-.04,Math.min(.97,p.onset+.62),u);
+ let z=blend(p.z0,p.z1,phase(-.08,1.08,u));
+ let x=dir*w*blend(-.5*p.z0,.5*p.z1,u);
+ let y=h*(.5-blend(p.a,p.b,t))*z;
+ if(p.maneuver==='loop'){
+  const R=loopRadius(p),run=w*p.z0;
+  const distance=u*(run+TAU*R)-run*p.pivot;
+  const angle=Math.max(0,Math.min(TAU,distance/R));
+  const along=run*(p.pivot-.5)+distance-R*angle+R*Math.sin(angle);
+  x=dir*along;
+  y=h*(.5-p.a)*p.z0+R*(1-Math.cos(angle));
+  z=p.z0+along*.16*p.hand/focal;
+ }else if(p.maneuver==='breakTurn'){
+  // Near pass, bank away in depth, then return on a higher, distant line.
+  const k=Math.sin(Math.PI*u);
+  x=dir*w*(-.5*z+1.00*k*p.z0);
+  z=blend(p.z0,p.z1,phase(.21,.79,u));
+  y=h*(.5-blend(p.a,p.b,phase(.24,.78,u)))*z;
+ }else if(p.maneuver==='barrel'){
+  const a=TAU*phase(p.onset,p.onset+p.duration,u);
+  const R=.091*Math.min(w,h);
+  y+=R*(1-Math.cos(a));z+=p.hand*R*Math.sin(a)/focal;
+ }else{
+  const bend=Math.sin(Math.PI*sat(u));
+  z+=p.arc*bend*bend;
+  if(p.a===p.b)y=h*(.5-p.a)*z;
+ }
+ return [x,y,z*focal];
+}
+
+function flightBank(p,u){
+ const t=(u-p.onset)/p.duration;
+ const a=phase(0,1,t),s=p.hand;
+ const entry=p.bank*(.65+.35*Math.cos(Math.PI*u));
+ switch(p.maneuver){
+  case 'inverted':{
+   const start=phase(p.halfStart,p.halfStart+.19,u),end=phase(p.halfEnd,p.halfEnd+.2,u);
+   return Math.PI*s*(start+end)+entry*(1-start+end);
+  }
+  case 'roll':case 'barrel':return entry+TAU*s*a;
+  case 'hesitation':{
+   let b=0;
+   for(let k=0;k<4;k++)b+=phase(k*.24,k*.24+.16,t);
+   return s*b*Math.PI*.5+entry*.36;
+  }
+  case 'breakTurn':return p.dir*(.34+1.05*(phase(.14,.42,u)-phase(.55,.84,u)));
+  case 'loop':return p.bank*.58;
+  case 'dive':case 'climb':return entry+s*.68*(phase(.02,.34,u)-phase(.5,.86,u));
+  default:return entry-.72*s*phase(.28,.79,u);
+ }
+}
+
+function positionPlane(p){
+ const u=p.u,eps=.001;
+ const [x,y,z]=flightPath(p,u);
+ const prev=flightPath(p,u-eps),next=flightPath(p,u+eps);
+ let fx=next[0]-prev[0],fy=next[1]-prev[1],fz=next[2]-prev[2];
+ const len=Math.hypot(fx,fy,fz)||1;
+ fx/=len;fy/=len;fz/=len;
+ // A fixed sideways axis avoids a 180° yaw discontinuity at the loop poles.
+ let rx=-fz,rz=fx;
+ if(p.maneuver==='loop'){rx=-.16*p.hand;rz=p.dir}
+ const rl=Math.hypot(rx,rz)||1;
+ rx/=rl;rz/=rl;
+ const ux=-rz*fy,uy=rz*fx-rx*fz,uz=rx*fy;
+ const roll=flightBank(p,u),cr=Math.cos(roll),sr=Math.sin(roll);
+ const rate=advanceRate(p,u);
+ p.speed=rate*len/(2*eps);
+ p.roll=roll;p.pitch=Math.asin(Math.max(-1,Math.min(1,fy)));p.yaw=Math.atan2(fz,fx);
+ p.x=x;p.y=y;p.z=z;
+ p.scale=unit*p.size;
+ p.m=[fx,rx*cr+ux*sr,ux*cr-rx*sr, fy,uy*sr,uy*cr, fz,rz*cr+uz*sr,uz*cr-rz*sr];
+ const bankRate=(flightBank(p,u+eps)-flightBank(p,u-eps))*rate/(2*eps);
+ const pull=((prev[1]+next[1]-2*y)*uy+(prev[0]+next[0]-2*x)*ux+(prev[2]+next[2]-2*z)*uz)*rate*rate/(eps*eps);
+ p.aileron=.49*Math.tanh(bankRate*.6);
+ p.elevator=.40*Math.tanh(pull/170)+.08*Math.sin(roll);
+ p.rudder=.30*Math.tanh(bankRate*.38+sr);
+ p.load=Math.min(1,Math.abs(p.aileron)*1.5+Math.abs(p.elevator)*1.65+Math.abs(sr)*.24);
+ p.throttle=sat(.32+.38*fy+.34*p.load+.20*phase(.1,.5,u));
+}
+
+function recordTips(p,at){
+ const [x,y,z]=p.spec.tips,m=p.m,k=p.scale;
+ const sample={at,load:p.load};
+ for(const side of [-1,1]){
+  sample[side]=[p.x+k*(m[0]*x+m[1]*side*y+m[2]*z),
+    p.y+k*(m[3]*x+m[4]*side*y+m[5]*z),
+    p.z+k*(m[6]*x+m[7]*side*y+m[8]*z)];
+ }
+ p.trail.push(sample);
+}
+
+function stepFleet(dt){
+ elapsed+=dt;
+ const w=skyW,h=skyH;
+ const follow=skyPtr.active&&!pref.paused;
+ camX+=((follow?(skyPtr.x/w-.5)*.05*w:0)-camX)*dt*3;
+ camY+=((follow?(skyPtr.y/h-.5)*.04*h:0)-camY)*dt*3;
+ for(const d of airDust){
+  d.x=(d.x+d.v*d.z*dt)%w;
+ }
+ for(const p of planes){
+  p.u+=advanceRate(p,p.u)*dt;
+  if(p.u>1+passPad(p)){p.passCount++;planPass(p);continue}
+  positionPlane(p);
+  p.spin=(p.spin+dt*(11+13*p.throttle))%TAU;
+  p.trailTick+=dt;
+  if(p.trailTick>=1/30){
+   p.trailTick-=1/30;
+   recordTips(p,elapsed);
+  }
+  while(p.trail.length&&elapsed-p.trail[0].at>2.5)p.trail.shift();
+ }
+ for(let i=pulses.length-1;i>=0;i--){
+  pulses[i].age+=dt;
+  if(pulses[i].age>2.4)pulses.splice(i,1);
+ }
+}
+
+// Markings, control surfaces and propellers use the same coordinates on both canvases.
+function rotateProp(pts,i,part,c,s,out){
+ const y0=part===5?0:part===6?.30:-.30,z0=part===5?-.01:.055;
+ const dy=pts[i+1]-y0,dz=pts[i+2]-z0;
+ out[0]=y0+dy*c-dz*s;out[1]=z0+dy*s+dz*c;
+}
+
+function drawWakes(alpha,light){
+ pen.strokeStyle=pen.fillStyle=light?'#304f70':'#c4def7';
+ pen.lineCap='round';
+ for(const p of planes){
+  const history=p.trail;
+  if(!history.length)continue;
+  for(const side of [-1,1]){
+   let lastX,lastY;
+   for(let i=history.length-1;i>=0;i--){
+    const c=history[i],v=c[side],age=elapsed-c.at;
+    const f=focal/v[2],tail=1-age/2.5;
+    const x=skyW*.5+camX+(v[0]-camX)*f;
+    const y=skyH*.5+camY-(v[1]+camY)*f+age*age*1.65;
+    if(i<history.length-1){
+     const strength=alpha*tail*(.24+.76*tail)*(.45+.44*c.load)*Math.min(1,f)*quietSky(x,y);
+     if(strength>.008){
+      pen.beginPath();pen.moveTo(lastX,lastY);pen.lineTo(x,y);
+      pen.lineWidth=Math.min(1.7,.7+.46*f);
+      pen.globalAlpha=strength;pen.stroke();
+      pen.lineWidth=f*(2.6+age*3);
+      pen.globalAlpha=strength*.22;pen.stroke();
+      // Fine particulate wake widens as it ages. Its phase is tied to emission.
+      const scatter=(1+age*5)*f;
+      pen.globalAlpha=strength*.82;
+      pen.fillRect(x+scatter*Math.sin(c.at*231+side),y+scatter*Math.cos(c.at*178+side),1.3,1.3);
+     }
+    }
+    lastX=x;lastY=y;
+   }
+  }
+ }
+ pen.globalAlpha=1;
+}
+
+// Suppress distracting background detail under the title and the turntable.
+// Soft falloffs travel with the document, independent of the fixed sky.
+let skyMask=null,maskScroll=0,maskEnabled=false;
+function labelInk(zones,x,y){
+ let ink=1;
+ for(const z of zones){
+  const dy=(y-z.y)/z.ry;
+  if(Math.abs(dy)>1.4)continue;
+  const dx=(x-z.x)/z.rx;
+  ink=Math.min(ink,.08+.92*phase(.55,1.9,dx*dx+dy*dy));
+ }
+ return ink;
+}
+function quietSky(x,y){
+ if(!maskEnabled)return 1;
+ const m=skyMask;
+ const dx=(x-m.cx)/m.rx,dy=(y+maskScroll-m.cy)/m.ry;
+ const tx=(x-m.tx)/m.tw,ty=(y+maskScroll-m.ty)/m.th;
+ return Math.min(labelInk(m.zones,x-m.left,y+maskScroll-m.top),
+  .07+.93*phase(.43,1.53,dx*dx+dy*dy)*phase(.66,1.57,tx*tx+ty*ty));
+}
+
+function drawSky(){
+ const w=skyW,h=skyH,light=pref.theme==='light';
+ maskScroll=scrollY;
+ maskEnabled=!!skyMask&&!soloFlight&&!view.hidden;
+ pen.clearRect(0,0,w,h);
+ const alpha=soloFlight?Math.max(.55,pref.alpha):pref.alpha;
+ if(alpha<=.005)return;
+ const pal=light?PAL_LIGHT:PAL_DARK;
+ const tex=pref.texture||'halftone',glyph=tex==='ascii'||tex==='geo';
+ const pitch=glyph?6:w<680?1.65:2;
+ const dot=pitch*(tex==='dots'?.56:.79);
+ pen.fillStyle=light?'#1f283b':'#eff0ec';
+ for(const d of airDust){
+  pen.globalAlpha=(.04+.15*d.z)*alpha*(light?.70:1);
+  pen.fillRect(d.x-camX*d.z,d.y-camY*d.z,d.z>.75?1.7:1.1,d.z>.75?1.7:1.1);
+ }
+ drawWakes(alpha,light);
+ for(const pl of pulses){
+  const R=pl.age*280,fade=(1-pl.age/2.4)*.42*alpha;
+  pen.globalAlpha=fade;
+  for(let k=0;k<72;k++){
+   const a=k/72*TAU;
+   pen.fillRect(pl.x+Math.cos(a)*R,pl.y+Math.sin(a)*R,1.65,1.65);
+  }
+ }
+ const cols=Math.ceil(w/pitch),rows=Math.ceil(h/pitch);
+ skyLat.ensure(cols,rows);
+ skyLat.begin();
+ const blade=[0,0];
+ for(const p of planes){
+  const pts=FLEET_CLOUDS[p.kind],m=p.m,k=p.scale;
+  const f=focal/p.z,bound=k*1.5*f,cx=w*.5+camX,cy=h*.5+camY;
+  const sx=cx+(p.x-camX)*f,sy=cy-(p.y+camY)*f;
+  if(sx+bound<0||sy+bound<0||sx-bound>w||sy-bound>h)continue;
+  const depthFade=.53+.47*sat((1.83-p.z/focal)/1.15);
+  const cs=Math.cos(p.spin),ss=Math.sin(p.spin);
+  const bankLight=.13*p.load;
+  for(let i=0;i<pts.length;i+=8){
+   let x=pts[i],y=pts[i+1],z=pts[i+2];
+   const nx=pts[i+3],ny=pts[i+4],nz=pts[i+5],base=pts[i+6],part=pts[i+7];
+   const arm=pts.levers[i>>3];
+   let accent=0;
+   if(arm>0){
+    const def=part===1?Math.sign(y)*p.aileron+(p.kind==='supersonic'?p.elevator:0):part===2?p.elevator:p.rudder;
+    if(part===8)y+=arm*def;
+    else z+=arm*def;
+    accent=Math.abs(def)*.84;
+   }else if(part>=5&&part<=7){
+    rotateProp(pts,i,part,cs,ss,blade);y=blade[0];z=blade[1];
+   }else if(part===9)accent=p.throttle*.40;
+   const rz=m[6]*x+m[7]*y+m[8]*z;
+   const depth=p.z+k*rz,ps=focal/depth;
+   const gx=Math.floor((cx+(p.x-camX+k*(m[0]*x+m[1]*y+m[2]*z))*ps)/pitch);
+   const gy=Math.floor((cy-(p.y+camY+k*(m[3]*x+m[4]*y+m[5]*z))*ps)/pitch);
+   if(gx<0||gx>=cols||gy<0||gy>=rows)continue;
+   const ax=m[0]*nx+m[1]*ny+m[2]*nz,ay=m[3]*nx+m[4]*ny+m[5]*nz,az=m[6]*nx+m[7]*ny+m[8]*nz;
+   const diff=Math.max(0,.36*ax+.64*ay-.68*az);
+   const rim=1-Math.abs(az);
+   const edge=base>1.08?.30+(base-1.08)*.56:0;
+   const lum=(.22*base+.56*base*diff+.19*rim*rim+edge+accent+(part===1?bankLight:0))*(1-rz*.19);
+   skyLat.plot(gx,gy,depth/unit,Math.min(1.05,lum)*depthFade);
+  }
+ }
+ if(glyph){
+  pen.font='600 8px monospace';
+  pen.textAlign='center';pen.textBaseline='middle';
+ }
+ const opacity=Math.min(1,alpha*(soloFlight?1.31:light?.85:.98));
+ for(let k=0;k<skyLat.dirtyLen;k++){
+  const idx=skyLat.dirty[k],gx=idx%cols,gy=(idx/cols)|0;
+  const l=skyLat.lum[idx],px=gx*pitch,py=gy*pitch;
+  if(l<.68&&.15+1.27*l<BAYER[((gy&3)<<2)|(gx&3)])continue;
+  const shade=Math.min(64,Math.max(7,Math.round(l*64)));
+  skyLat.enqueue(idx,Math.round(quietSky(px,py)*20),shade);
+ }
+ skyLat.paint(pen,pal,pitch,dot,opacity,tex);
 }
 
 // 3D Delos Halftone Aircraft Engine
-// - #sky: 3D Airshow / Aerobatic horizontal flight passes (flyby, aileron roll, climb, banked crossover, echelon)
+// #sky uses world-space flight paths in airshow.js.
 // - #jet: Ultra-dense Delos Bayer-dithered rotating 3D model with 2s post-drag hold & silky smooth return
 const sky=$('#sky'),pen=sky.getContext('2d');
 const STEP=1/60,TAU=Math.PI*2;
@@ -1117,8 +1513,8 @@ const ICON_MOON='<svg width="15" height="15" viewBox="0 0 24 24" fill="none" str
 
 if(!pref.theme)pref.theme='dark';
 if(!TEX_MODES.includes(pref.texture))pref.texture='halftone';
-if(!pref.roster)pref.roster='mixed';
-if(typeof pref.heroIdx!=='number')pref.heroIdx=0;
+if(!FLEET_TYPES.some(t=>t.id===pref.roster))pref.roster='mixed';
+if(!Number.isInteger(pref.heroIdx)||pref.heroIdx<0)pref.heroIdx=0;
 
 const PAL_DARK=Array.from({length:65},(_,n)=>`rgb(${Math.round(248*n/64)+7},${Math.round(249*n/64)+7},${Math.round(245*n/64)+6})`);
 const PAL_LIGHT=Array.from({length:65},(_,n)=>{
@@ -1139,10 +1535,12 @@ class DelosLattice{
   this.cols=cols;this.rows=rows;
   const n=cols*rows;
   this.z=new Float32Array(n);this.lum=new Float32Array(n);this.stamp=new Uint32Array(n);this.dirty=new Int32Array(n);
+  this.next=new Int32Array(n);this.head=new Int32Array(21*65);
  }
  begin(){
   this.frame++;if(this.frame>2e9){this.stamp.fill(0);this.frame=1}
   this.dirtyLen=0;
+  this.head.fill(-1);
  }
  plot(gx,gy,depth,luma){
   if(gx<0||gy<0||gx>=this.cols||gy>=this.rows)return;
@@ -1151,495 +1549,311 @@ class DelosLattice{
    this.stamp[idx]=this.frame;this.z[idx]=depth;this.lum[idx]=luma;
    this.dirty[this.dirtyLen++]=idx;
   }else if(depth<this.z[idx]){
-   this.z[idx]=depth;this.lum[idx]=luma;
-  }else if(depth<this.z[idx]+.10&&luma>this.lum[idx]){
+   this.lum[idx]=this.z[idx]-depth<.027?Math.max(luma,this.lum[idx]):luma;
+   this.z[idx]=depth;
+  }else if(depth<this.z[idx]+.027&&luma>this.lum[idx]){
    this.lum[idx]=luma;
   }
+ }
+ // Paint in shade/opacity batches after depth testing. A cell belongs to
+ // one bucket only, so this never changes the occlusion order.
+ enqueue(idx,alpha,shade){
+  const key=alpha*65+shade;
+  this.next[idx]=this.head[key];this.head[key]=idx;
+ }
+ paint(c,pal,pitch,dot,opacity,tex){
+  const ramp=tex==='ascii'?ASCII_RAMP:tex==='geo'?GEO_RAMP:null;
+  for(let a=1;a<=20;a++){
+   let first=true;
+   for(let n=0;n<=64;n++){
+    let idx=this.head[a*65+n];
+    if(idx<0)continue;
+    if(first){c.globalAlpha=opacity*a/20;first=false}
+    c.fillStyle=pal[n];
+    const size=tex==='dots'?dot*(.70+.46*n/64):dot;
+    const symbol=ramp&&ramp[Math.min(ramp.length-1,Math.max(1,Math.floor(n/64*ramp.length)))];
+    for(;idx>=0;idx=this.next[idx]){
+     const x=idx%this.cols*pitch,y=((idx/this.cols)|0)*pitch;
+     if(ramp)c.fillText(symbol,x+pitch*.5,y+pitch*.5);
+     else c.fillRect(x,y,size,size);
+    }
+   }
+  }
+  c.globalAlpha=1;
  }
 }
 
 const heroLat=new DelosLattice(),skyLat=new DelosLattice();
 
-// ═══════════════ 1. BACKGROUND 3D AIRSHOW / AEROBATIC HORIZONTAL FLIGHT (#sky) ═══════════════
-// Aircraft streak horizontally left↔right across 3D sky corridors performing authentic airshow maneuvers:
-// flyby, 360° aileron roll (tonneau), steep climb-out, banked crossover, and echelon formation pass.
-let skyW=1,skyH=1,skyDpr=1,elapsed=0,lastNow=0,acc=0,frameId=0;
-let planes=[],contrails=[],pulses=[],airDust=[];
-const skyPtr={x:0,y:0,active:false};
-const MANEUVERS=['flyby','aileronRoll','crossBank','climb','flyby','aileronRoll','crossBank','climb','flyby'];
-const LANES=[.15,.82,.30,.68,.48,.22,.76,.40,.60];
-
-function seedDust(){
- airDust=[];let s=4219;
- const r=()=>((s=Math.imul(s,1664525)+1013904223>>>0)/4294967296);
- for(let i=0;i<130;i++)airDust.push({x:r()*skyW,y:r()*skyH,z:.2+r()*.8,v:14+r()*26});
-}
-
-function makeAirshowPlane(kindIdx,slot,total,stagger=true){
- const spec=FLEET_TYPES[kindIdx%FLEET_TYPES.length];
- const dir=slot%2===0?1:-1; // alternating left->right and right->left airshow passes
- const maneuver=MANEUVERS[slot%MANEUVERS.length];
- const pad=240;
- const spanX=skyW+pad*2;
- const uInit=stagger?((slot+.35)/Math.max(1,total)):0;
- const x=dir>0?(-pad+uInit*spanX):(skyW+pad-uInit*spanX);
- const laneY=skyH*LANES[slot%LANES.length];
- // Stagger 3D depth z from near foreground (-0.42) to distant high sky (+0.78)
- const zBase=-.38+1.10*((slot*37%11)/10);
- const speed=(88+46*spec.speed)*(1.18-.28*(zBase+.4));
- // Slight 3D crossing angle into/out of depth for rich 3D flight feel
- const yawSkew=(slot%3===0?.15:slot%3===1?-.13:.05)*dir;
- const showBank=dir*(maneuver==='crossBank'?.72:maneuver==='climb'?.48:.40);
- return {
-  id:slot+1,slot,kind:spec.id,spec,dir,maneuver,
-  x,y:laneY,y0:laneY,z:zBase,z0:zBase,
-  speed,yawSkew,showBank,
-  pitch:maneuver==='climb'?.08:.03,
-  roll:showBank,
-  baseScale:(.92+.24*((slot*23)%7)/6)*(spec.id==='widebody'?1.22:spec.id==='light'?.80:1),
-  trailTick:0,
-  passCount:0
- };
-}
-
-function resetAirshowPass(p){
- p.passCount++;
- const pad=240;
- // Alternate direction or keep lane crisp, pick next airshow maneuver & altitude corridor
- if(p.passCount%2===1)p.dir=-p.dir;
- p.maneuver=MANEUVERS[(p.slot+p.passCount*2)%MANEUVERS.length];
- p.x=p.dir>0?-pad:skyW+pad;
- p.y0=skyH*LANES[(p.slot+p.passCount*3)%LANES.length];
- p.y=p.y0;
- p.z0=-.38+1.05*(((p.slot*37+p.passCount*19)%11)/10);
- p.z=p.z0;
- p.speed=(88+46*p.spec.speed)*(1.18-.28*(p.z0+.4));
- p.yawSkew=(((p.slot+p.passCount)%3)-1)*.13;
- p.showBank=p.dir*(p.maneuver==='crossBank'?.74:p.maneuver==='climb'?.46:.42);
-}
-
-function buildFleet(roster,count){
- const list=roster==='mixed'
-  ?[0,4,1,2,3,5,4,0,2]
-  :Array.from({length:9},()=>FLEET_TYPES.findIndex(t=>t.id===roster));
- const n=Math.max(4,Math.min(9,count||6));
- planes=[];contrails=[];
- for(let i=0;i<n;i++)planes.push(makeAirshowPlane(list[i%list.length],i,n,true));
- for(let k=0;k<36;k++)stepFleet(STEP);
- updateFleetLabel();
-}
-
-function updateFleetLabel(){
- const el=$('#fleetCount');if(el)el.textContent=planes.length+' 架';
-}
-
-// 3D airshow transform: local (+x nose, +y right wing, +z dorsal up) -> screen (+x right, +y down, +z depth)
-function airshowTransform(x,y,z,dir,pitch,roll,yawSkew){
- // 1. Roll around nose axis (+x)
- const cr=Math.cos(roll),sr=Math.sin(roll);
- const y1=y*cr-z*sr,z1=y*sr+z*cr;
- // 2. Pitch nose UP (+pitch raises nose +x into +z)
- const cp=Math.cos(pitch),sp=Math.sin(pitch);
- const x2=x*cp-z1*sp,z2=x*sp+z1*cp;
- // 3. Orient horizontally left->right (heading=0) or right->left (heading=PI) + oblique 3D yawSkew
- const h=(dir>0?0:Math.PI)+yawSkew;
- const ch=Math.cos(h),sh=Math.sin(h);
- return [x2*ch-y1*sh, -z2, x2*sh+y1*ch];
-}
-
-function stepFleet(dt){
- elapsed+=dt;
- const w=Math.max(320,skyW),h=Math.max(320,skyH),pad=240,spanX=w+pad*2,mDim=Math.min(w,h);
-
- // Crisp horizontal stratospheric windstream dust (matches horizontal flight aesthetic)
- for(const d of airDust){
-  let vx=d.v*d.z,vy=Math.sin(d.x*.004+elapsed*.35)*3.5;
-  if(skyPtr.active){
-   const dx=d.x-skyPtr.x,dy=d.y-skyPtr.y,dist=Math.hypot(dx,dy);
-   if(dist<120&&dist>1){const f=(1-dist/120)*85;vx+=dx/dist*f;vy+=dy/dist*f}
-  }
-  d.x=(d.x+vx*dt+w)%w;d.y=(d.y+vy*dt+h)%h;
- }
-
- for(const p of planes){
-  p.x+=p.dir*p.speed*dt;
-  const u=p.dir>0?(p.x+pad)/spanX:(w+pad-p.x)/spanX; // normalized 0..1 progress across sky
-  if(u>1.02){resetAirshowPass(p);continue}
-
-  // Evaluate crisp 3D aerobatic maneuver attitude & trajectory (NO fish-like meandering!)
-  let targetPitch=.025,targetRoll=p.showBank,vy=0,zOff=0;
-  if(p.maneuver==='aileronRoll'){
-   // Smooth 360° barrel / aileron roll across mid-pass (u in [0.22, 0.78])
-   const t=Math.max(0,Math.min(1,(u-.22)/.56));
-   const s=t*t*(3-2*t);
-   targetRoll=p.showBank+p.dir*TAU*s;
-   targetPitch=.04+.06*Math.sin(t*Math.PI);
-   vy=-Math.sin(t*Math.PI)*22;
-   zOff=-.16*Math.sin(t*Math.PI);
-  }else if(p.maneuver==='climb'){
-   // Low horizontal entry -> dramatic airshow pull-up climb into 3D depth!
-   const t=Math.max(0,Math.min(1,(u-.26)/.64));
-   const s=t*t*(3-2*t);
-   targetPitch=.03+.30*s;
-   targetRoll=p.showBank*(1+.35*Math.sin(t*Math.PI));
-   vy=-p.speed*Math.sin(targetPitch)*.52;
-   zOff=.38*s;
-  }else if(p.maneuver==='crossBank'){
-   // High-speed banked display pass showing full 3D top wing & engines
-   const s=Math.sin(u*Math.PI);
-   targetRoll=p.showBank*(.65+.52*s);
-   targetPitch=.05*Math.cos(u*Math.PI);
-   vy=-Math.sin(u*Math.PI)*10;
-   zOff=-.22*s;
-  }else{
-   // Clean horizontal high-speed flyby with subtle aerodynamic lift breath
-   targetRoll=p.showBank*(.78+.22*Math.sin(u*Math.PI));
-   targetPitch=.035;
-   zOff=(u-.5)*p.yawSkew*1.4;
-  }
-
-  // Gentle vertical dodge only if cursor directly blocks its flight path
-  if(skyPtr.active){
-   const dx=p.x-skyPtr.x,dy=p.y-skyPtr.y,dist=Math.hypot(dx,dy);
-   if(dist<145&&dist>1){
-    const away=dy>=0?1:-1;
-    vy+=away*(1-dist/145)*65;
-    targetRoll+=p.dir*away*(1-dist/145)*.38;
-   }
-  }
-
-  p.y+=vy*dt;
-  p.z=p.z0+zOff;
-  p.pitch+=(targetPitch-p.pitch)*Math.min(1,dt*6);
-  p.roll+=(targetRoll-p.roll)*Math.min(1,dt*7);
-
-  // Stream clean airshow smoke / wingtip contrails (fumigène / tourbillons marginaux)
-  p.trailTick+=dt;
-  if(p.trailTick>.045&&u>.03&&u<.97){
-   p.trailTick=0;
-   const perspBase=1/(1.30+p.z*.42);
-   const sc=Math.min(148,Math.max(66,mDim*.130))*p.baseScale*perspBase;
-   const [tx,ty,tz]=p.spec.tips;
-   for(const side of [-1,1]){
-    const [wx,wy]=airshowTransform(tx,side*ty,tz,p.dir,p.pitch,p.roll,p.yawSkew);
-    contrails.push({x:p.x+wx*sc,y:p.y+wy*sc,life:1,z:p.z});
-   }
-  }
- }
-
- for(let i=contrails.length-1;i>=0;i--){
-  contrails[i].life-=dt*.48;
-  if(contrails[i].life<=0)contrails.splice(i,1);
- }
- if(contrails.length>520)contrails.splice(0,contrails.length-520);
- for(let i=pulses.length-1;i>=0;i--){
-  pulses[i].age+=dt;
-  if(pulses[i].age>2.4)pulses.splice(i,1);
+// The interaction surface sizes the model. Its canvas has independent overscan.
+let jet,stage,ctx,jetW=1,jetH=1,jetDpr=1,heroBox=null,heroVisible=true;
+const IDEAL_PITCH=.39,AUTO_YAW_SPD=.39,HOLD_SEC=2,RETURN_SEC=1.8;
+let curYaw=.59,curPitch=IDEAL_PITCH,curRoll=.06,curBank=.08;
+let dragOn=false,dragMoved=false,dragX=0,dragY=0,dragYaw=0,dragPitch=0,dragId=null;
+let releaseWall=-99,heldPitch=IDEAL_PITCH,heldRoll=0,heldBank=0;
+let heroPtr=null,hoverLight=0,hovering=false;
+let morphStart=-99,morphSource=null;
+const MORPH_DUR=1.46;
+const capacity=Math.max(...Object.values(HERO_CLOUDS).map(c=>c.length/8));
+const morphBuffer=new Float32Array(capacity*8);
+const swOrb=new Float32Array(capacity),swRad=new Float32Array(capacity),swDelay=new Float32Array(capacity),swKeep=new Float32Array(capacity);
+{
+ let s=8089;const r=()=>((s=Math.imul(s,1664525)+1013904223>>>0)/4294967296);
+ for(let i=0;i<capacity;i++){
+  swOrb[i]=i%5*TAU/5+(r()-.5)*.24;
+  swRad[i]=.06+1.46*r()**1.64;
+  swDelay[i]=r()*.12;
+  swKeep[i]=r();
  }
 }
 
-function drawSky(){
- const w=skyW,h=skyH,light=pref.theme==='light';
- pen.clearRect(0,0,w,h);
- const alpha=pref.alpha;
- if(alpha<=.005)return;
- const pal=light?PAL_LIGHT:PAL_DARK;
- const tex=pref.texture||'halftone';
-
- // Crisp fine Delos integer lattice for sky fleet (4px pitch on desktop = razor-sharp 3D airshow planes!)
- const pitch=w<640?4:4.5;
- const dot=pitch*.74;
-
- pen.fillStyle=light?'#1f283b':'#eff0ec';
- for(const d of airDust){
-  const gx=Math.floor(d.x/pitch)*pitch,gy=Math.floor(d.y/pitch)*pitch;
-  pen.globalAlpha=(.04+.15*d.z)*alpha*(light?.70:1);
-  pen.fillRect(gx,gy,d.z>.75?1.8:1.2,d.z>.75?1.8:1.2);
- }
- // Horizontal / helical wingtip airshow smoke ribbons (Delos square pixels)
- for(const c of contrails){
-  const a=c.life*c.life*.30*alpha*(light?.68:1);
-  if(a<.015)continue;
-  pen.globalAlpha=a;
-  const gx=Math.floor(c.x/pitch)*pitch,gy=Math.floor(c.y/pitch)*pitch;
-  pen.fillRect(gx,gy,dot*.62,dot*.62);
- }
- for(const pl of pulses){
-  const R=pl.age*280,fade=(1-pl.age/2.4)*.42*alpha;
-  pen.globalAlpha=fade;
-  for(let k=0;k<60;k++){
-   const a=k/60*TAU;
-   const gx=Math.floor((pl.x+Math.cos(a)*R)/pitch)*pitch;
-   const gy=Math.floor((pl.y+Math.sin(a)*R)/pitch)*pitch;
-   pen.fillRect(gx,gy,dot*.75,dot*.75);
-  }
- }
-
- const cols=Math.ceil(w/pitch),rows=Math.ceil(h/pitch);
- skyLat.ensure(cols,rows);
- skyLat.begin();
- const mDim=Math.min(w,h);
- const lx=.36,ly=-.58,lz=-.73;
-
- for(const p of planes){
-  const pts=FLEET_CLOUDS[p.kind];
-  const perspBase=1/(1.30+p.z*.42);
-  const sc=Math.min(148,Math.max(66,mDim*.130))*p.baseScale*perspBase;
-  const depthFade=Math.max(.34,Math.min(1,1.04-(p.z+.42)*.42));
-  const spin=elapsed*18,cs=Math.cos(spin),ss=Math.sin(spin);
-  for(let i=0;i<pts.length;i+=8){
-   let x=pts[i],y=pts[i+1],z=pts[i+2];
-   const nx=pts[i+3],ny=pts[i+4],nz=pts[i+5],baseS=pts[i+6],part=pts[i+7];
-   if(part===5){
-    const cy0=Math.abs(y)>.18?(y>0?.30:-.30):0,cz0=Math.abs(y)>.18?.055:-.01;
-    const dy=y-cy0,dz=z-cz0;
-    y=cy0+dy*cs-dz*ss;z=cz0+dy*ss+dz*cs;
-   }
-   const [rx,ry,rz]=airshowTransform(x,y,z,p.dir,p.pitch,p.roll,p.yawSkew);
-   const persp=3.4/(3.4+rz*.45);
-   const sx=p.x+rx*sc*persp,sy=p.y+ry*sc*persp;
-   if(sx<-pitch||sy<-pitch||sx>w+pitch||sy>h+pitch)continue;
-   const [rnx,rny,rnz]=airshowTransform(nx,ny,nz,p.dir,p.pitch,p.roll,p.yawSkew);
-   const diff=Math.pow(Math.max(0,rnx*lx+rny*ly+rnz*lz),1.15);
-   const rim=Math.pow(1-Math.min(1,Math.abs(rnz)),2.2);
-   const lum=Math.min(1,(.11+.72*diff+.28*rim)*baseS*depthFade);
-   skyLat.plot(Math.floor(sx/pitch),Math.floor(sy/pitch),p.z*2.5+rz*.35,lum);
-  }
- }
-
- const count=skyLat.dirtyLen;
- if(!count){pen.globalAlpha=1;return}
- pen.globalAlpha=Math.min(1,alpha*(light?.88:.92));
- if(tex==='ascii'||tex==='geo'){
-  pen.font=`600 ${Math.max(8,pitch+2)}px var(--mono)`;
-  pen.textAlign='center';pen.textBaseline='middle';
- }
- let lastShade=-1;
- for(let k=0;k<count;k++){
-  const idx=skyLat.dirty[k];
-  const gx=idx%cols,gy=(idx/cols)|0;
-  let l=skyLat.lum[idx];
-  const bayer=BAYER[((gy&3)<<2)|(gx&3)];
-  if(l<.68&&l*1.36<bayer)continue;
-  const sweep=.88+.16*Math.pow(.5+.5*Math.cos((gx+gy*.57)*.09-2.2*elapsed),2);
-  l=Math.min(1,l*sweep);
-  const shade=Math.min(64,Math.max(7,Math.round(l*64)));
-  if(shade!==lastShade){pen.fillStyle=pal[shade];lastShade=shade}
-  const px=gx*pitch,py=gy*pitch;
-  if(tex==='halftone')pen.fillRect(px,py,dot,dot);
-  else if(tex==='dots'){const r=Math.max(.9,dot*.34*(.55+.55*l));pen.fillRect(px+pitch*.5-r,py+pitch*.5-r,r*2,r*2)}
-  else if(tex==='ascii')pen.fillText(ASCII_RAMP[Math.min(ASCII_RAMP.length-1,Math.max(1,Math.floor(l*ASCII_RAMP.length)))],px+pitch*.5,py+pitch*.5);
-  else pen.fillText(GEO_RAMP[Math.min(GEO_RAMP.length-1,Math.floor(l*GEO_RAMP.length))],px+pitch*.5,py+pitch*.5);
- }
- pen.globalAlpha=1;
-}
-
-// ═══════════════ 2. HERO ROTATING 3D PARTICLE MODEL (#jet) ═══════════════
-// Ultra-dense Delos 2.4px integer square lattice + sculptural "骨感" edges + 2.0s hold after drag + silky smooth return!
-let jet,ctx,jetW=1,jetH=1,jetDpr=1;
-const IDEAL_PITCH=.36,AUTO_YAW_SPD=.40,HOLD_SEC=2.0,RETURN_SEC=1.8;
-let curYaw=.62,curPitch=IDEAL_PITCH,curRoll=.08;
-let dragOn=false,dragMoved=false,dragX=0,dragY=0,dragYaw=0,dragPitch=0;
-let releaseWall=-99,heldPitch=IDEAL_PITCH,heldRoll=0;
-let heroPtr=null;
-let morphStart=-99,morphFrom=0,morphTo=0;
-const MORPH_DUR=1.45;
-
-const SWIRL_N=24000,swOrb=new Float32Array(SWIRL_N),swRad=new Float32Array(SWIRL_N),swDelay=new Float32Array(SWIRL_N);
-{let s=8089;const r=()=>((s=Math.imul(s,1664525)+1013904223>>>0)/4294967296);
- for(let i=0;i<SWIRL_N;i++){swOrb[i]=r()*TAU;swRad[i]=.22+.60*r();swDelay[i]=r()*.26}}
-
+function heroModel(){return FLEET_TYPES[pref.heroIdx%FLEET_TYPES.length]}
 function updateHeroRail(){
- const el=$('#jetLabel'),spec=FLEET_TYPES[pref.heroIdx%FLEET_TYPES.length];
+ const el=$('#jetLabel'),spec=heroModel();
  if(el)el.textContent=spec.tag+'　/　'+spec.fr;
 }
 
+// Five tilted streams peel away from nose to tail. A fresh click snapshots
+// the live cloud, so no intermediate aircraft is forced onto the screen.
+function heroCloudAt(t,snapshot=false){
+ const dest=HERO_CLOUDS[heroModel().id];
+ if(!morphSource||t>=MORPH_DUR){
+  morphSource=null;
+  return dest;
+ }
+ const src=morphSource,len=Math.max(src.length,dest.length);
+ for(let j=0;j<len;j+=8){
+  const i=j>>3,a=j%src.length,b=j%dest.length;
+  const delay=swDelay[i]+.21*sat(.5-src[a]*.42);
+  const k=phase(delay,MORPH_DUR-.33+delay,t);
+  const arc=4*k*(1-k),r=swRad[i]*arc;
+  const wave=src[a+7]<0?Math.max(arc,-src[a+7]*(1-k)):arc;
+  if(!snapshot&&swKeep[i]<=.65*wave-.09){morphBuffer[j+7]=-wave;continue}
+  const angle=swOrb[i]+3.22*k+.24*src[a]-1.40*r;
+  const ca=Math.cos(angle)*r,sa=Math.sin(angle)*r;
+  const gather=1-.67*arc;
+  morphBuffer[j]=blend(src[a],dest[b],k)*gather+ca*1.27;
+  morphBuffer[j+1]=blend(src[a+1],dest[b+1],k)*gather+sa*.92;
+  morphBuffer[j+2]=blend(src[a+2],dest[b+2],k)*gather+sa*(i%2?.86:-.74)+ca*.19;
+  for(let d=3;d<=6;d++)morphBuffer[j+d]=blend(src[a+d],dest[b+d],k);
+  morphBuffer[j+7]=-wave;
+ }
+ return morphBuffer.subarray(0,len);
+}
+
 function cycleHeroModel(){
- morphFrom=pref.heroIdx%FLEET_TYPES.length;
- pref.heroIdx=(morphFrom+1)%FLEET_TYPES.length;
- morphTo=pref.heroIdx;
+ const source=heroCloudAt(elapsed-morphStart,true);
+ morphSource=pref.paused?null:morphSource?source.slice():source;
+ pref.heroIdx=(pref.heroIdx+1)%FLEET_TYPES.length;
  morphStart=elapsed;
  save();updateHeroRail();
- if(pref.paused){morphStart=-99;drawHero()}
+ if(pref.paused)drawHero();
 }
 
 function stepHeroAngles(dt,wallSec){
- if(dragOn){
-  curRoll+=(0-curRoll)*Math.min(1,dt*10);
-  return;
- }
  const since=wallSec-releaseWall;
- // 1. Hold completely still for 2.0 seconds after dragging so user can inspect the chosen angle!
- if(since>=0&&since<HOLD_SEC)return;
- const targetPitch=IDEAL_PITCH+.065*Math.sin(elapsed*.58);
- const targetRoll=.095*Math.sin(elapsed*.39);
- // 2. Silky quintic smooth return over 1.8s (never snaps back — resumes continuous turntable rotation from curYaw!)
+ if(dragOn||since>=0&&since<HOLD_SEC)return;
+ const targetPitch=IDEAL_PITCH+.075*Math.sin(elapsed*.51);
+ const targetRoll=.075*Math.sin(elapsed*.41+.7);
+ const targetBank=.16*Math.sin(curYaw*1.97+.7)+.065*Math.sin(elapsed*.52);
+ const speed=AUTO_YAW_SPD*(1-.20*Math.sin(2*curYaw)+.12*Math.sin(.65*elapsed));
  if(since>=HOLD_SEC&&since<HOLD_SEC+RETURN_SEC){
-  const r=(since-HOLD_SEC)/RETURN_SEC;
-  const s=r*r*r*(r*(r*6-15)+10); // C2 quintic smootherstep
-  curPitch=heldPitch+(targetPitch-heldPitch)*s;
-  curRoll=heldRoll+(targetRoll-heldRoll)*s;
-  curYaw+=AUTO_YAW_SPD*s*dt;
+  const r=(since-HOLD_SEC)/RETURN_SEC,s=r*r*r*(r*(r*6-15)+10);
+  curPitch=blend(heldPitch,targetPitch,s);
+  curRoll=blend(heldRoll,targetRoll,s);
+  curBank=blend(heldBank,targetBank,s);
+  curYaw+=speed*s*dt;
  }else{
-  curYaw+=AUTO_YAW_SPD*dt;
-  curPitch+=(targetPitch-curPitch)*Math.min(1,dt*4);
-  curRoll+=(targetRoll-curRoll)*Math.min(1,dt*4);
+  curYaw+=speed*dt;
+  const a=1-Math.exp(-dt*4);
+  curPitch=blend(curPitch,targetPitch,a);
+  curRoll=blend(curRoll,targetRoll,a);
+  curBank=blend(curBank,targetBank,a);
  }
+ hoverLight=blend(hoverLight,hovering?1:0,1-Math.exp(-dt*12));
+}
+
+const jetResize=new ResizeObserver(()=>{
+ if(stage&&stage.isConnected&&!view.hidden){sizeJet();drawHero();drawSky()}
+});
+const jetObserver=new IntersectionObserver(entries=>{
+ for(const entry of entries)if(entry.target===stage){
+  heroVisible=entry.isIntersecting;
+  if(heroVisible)drawHero();
+ }
+},{rootMargin:'210px'});
+
+function sizeJet(){
+ const b=stage.getBoundingClientRect(),copy=$('.hero-copy').getBoundingClientRect();
+ if(!b.width||!b.height)return;
+ const small=innerWidth<=720;
+ const sc=Math.min(b.width*(small?.426:.418),b.height*(small?.71:.675));
+ const centerX=b.left+b.width*.5,centerY=b.top+b.height*.50;
+ // Canvas bounds extend past the old rails to the available viewport edges.
+ // Taper at the *outermost* few percent, keeping the main silhouette intact.
+ const radius=Math.ceil(sc*2.22);
+ const left=Math.max(0,Math.floor(centerX-radius));
+ const right=Math.min(document.documentElement.clientWidth,Math.ceil(centerX+radius));
+ const top=Math.floor(centerY-radius);
+ jetDpr=Math.min(2,devicePixelRatio||1);jetW=right-left;jetH=radius*2;
+ jet.style.cssText='left:'+(left-b.left)+'px;top:'+(top-b.top)+'px;width:'+jetW+'px;height:'+jetH+'px';
+ jet.width=Math.round(jetW*jetDpr);jet.height=Math.round(jetH*jetDpr);
+ ctx=jet.getContext('2d');
+ ctx.setTransform(jetDpr,0,0,jetDpr,0,0);
+ const zones=Array.from(document.querySelectorAll('.hero-copy h1,.hero-copy p,.hero-copy .actions,.hero .rail span,.resume,.section h2,.section .micro')).map(e=>{
+  const r=e.getBoundingClientRect();
+  return {x:r.left+r.width/2-left,y:r.top+r.height/2-top,
+   rx:r.width*.58+20,ry:r.height*.65+17};
+ });
+ heroBox={cx:centerX-left,cy:centerY-top,sc,small,zones,ink:new Uint8Array(0)};
+ skyMask={cx:centerX,cy:centerY+scrollY,rx:sc*1.22,ry:sc*.79,
+  tx:copy.left+copy.width/2,ty:copy.top+scrollY+copy.height/2,
+  tw:copy.width*.68,th:copy.height*.80,zones,left,top:top+scrollY};
 }
 
 function setupJet(){
- jet=$('#jet');
- if(!jet){updateMotion();return}
- const rect=jet.getBoundingClientRect();
- jetDpr=Math.min(2,devicePixelRatio||1);
- jetW=Math.max(1,rect.width);jetH=Math.max(1,rect.height);
- jet.width=Math.round(jetW*jetDpr);jet.height=Math.round(jetH*jetDpr);
- ctx=jet.getContext('2d');ctx.setTransform(jetDpr,0,0,jetDpr,0,0);
- updateHeroRail();
- jet.onpointerdown=e=>{
-  dragOn=true;dragMoved=false;dragX=e.clientX;dragY=e.clientY;
-  dragYaw=curYaw;dragPitch=curPitch;
-  try{jet.setPointerCapture(e.pointerId)}catch{}
+ jetResize.disconnect();jetObserver.disconnect();
+ const next=$('#jetStage');
+ if(stage!==next){dragOn=false;dragId=null;heroPtr=null;hovering=false;hoverLight=0}
+ stage=next;jet=$('#jet');skyMask=null;heroVisible=true;
+ if(!stage||!jet){updateMotion();return}
+ updateHeroRail();sizeJet();
+ jetResize.observe(stage);jetObserver.observe(stage);
+ stage.onpointerdown=e=>{
+  if(!e.isPrimary||e.button!==0||dragOn)return;
+  dragId=e.pointerId;dragOn=true;dragMoved=false;dragX=e.clientX;dragY=e.clientY;
+  dragYaw=curYaw;dragPitch=curPitch;hoverLight=0;
+  try{stage.setPointerCapture(dragId)}catch{}
  };
- jet.onpointermove=e=>{
-  const b=jet.getBoundingClientRect();
-  heroPtr=[e.clientX-b.left,e.clientY-b.top];
-  if(!dragOn)return;
+ stage.onpointermove=e=>{
+  if(!e.isPrimary)return;
+  if(!dragOn){
+   if(e.pointerType==='mouse'&&e.buttons===0){
+    const b=jet.getBoundingClientRect();
+    heroPtr=[e.clientX-b.left,e.clientY-b.top];hovering=true;
+   }
+   return;
+  }
+  if(e.pointerId!==dragId)return;
   const dx=e.clientX-dragX,dy=e.clientY-dragY;
-  if(Math.hypot(dx,dy)>5)dragMoved=true;
+  if(!dragMoved&&dx*dx+dy*dy<=25)return;
+  dragMoved=true;
   curYaw=dragYaw+dx*.0105;
-  curPitch=Math.max(-1.25,Math.min(1.25,dragPitch+dy*.0085));
+  curPitch=Math.max(-1.32,Math.min(1.32,dragPitch+dy*.0085));
   if(pref.paused)drawHero();
  };
  const endDrag=e=>{
-  if(!dragOn)return;
-  dragOn=false;
-  try{jet.releasePointerCapture(e.pointerId)}catch{}
+  if(!dragOn||e.pointerId!==dragId)return;
+  dragOn=false;dragId=null;
   if(dragMoved){
    releaseWall=performance.now()*.001;
-   heldPitch=curPitch;heldRoll=curRoll;
-  }else cycleHeroModel();
+   heldPitch=curPitch;heldRoll=curRoll;heldBank=curBank;
+  }else if(e.type==='pointerup')cycleHeroModel();
  };
- jet.onpointerup=endDrag;
- jet.onpointercancel=()=>{if(dragOn){dragOn=false;releaseWall=performance.now()*.001;heldPitch=curPitch;heldRoll=curRoll}};
- jet.onpointerleave=()=>{heroPtr=null};
- const nextBtn=$('#nextJet');
- if(nextBtn)nextBtn.onclick=e=>{e.stopPropagation();cycleHeroModel()};
+ stage.onpointerup=stage.onpointercancel=stage.onlostpointercapture=endDrag;
+ stage.onpointerleave=()=>{hovering=false};
+ $('#nextJet').onclick=e=>{e.stopPropagation();cycleHeroModel()};
  updateMotion();
 }
 
-function drawHero(){
- if(!jet||!ctx||view.hidden)return;
- const w=jetW,h=jetH,light=pref.theme==='light';
- ctx.setTransform(jetDpr,0,0,jetDpr,0,0);
- ctx.clearRect(0,0,w,h);
- const pal=light?PAL_LIGHT:PAL_DARK;
-
- // Ultra-fine Delos integer square halftone pitch (2.4px desktop / 2.1px mobile, exact ~74% square fill!)
- const pitch=w<380?2.1:2.4;
- const dot=pitch*.735;
- const cols=Math.ceil(w/pitch),rows=Math.ceil(h/pitch);
- heroLat.ensure(cols,rows);
- heroLat.begin();
-
- const cy=Math.cos(curYaw),sy=Math.sin(curYaw);
- const cp=Math.cos(curPitch),sp=Math.sin(curPitch);
- const cr=Math.cos(curRoll),sr=Math.sin(curRoll);
- const project3D=(x,y,z)=>{
-  const x1=x*cy-y*sy,y1=x*sy+y*cy;
-  const x2=x1*cr-z*sr,z2=x1*sr+z*cr;
-  const y3=y1*cp-z2*sp,z3=y1*sp+z2*cp;
-  return [x2,-z3,y3];
+// The cover has its own camera: bank about the aircraft's longitudinal axis,
+// yaw on the turntable, then tilt the view. Resolve the matrix once per frame.
+function heroMatrix(){
+ const cy=Math.cos(curYaw),sy=Math.sin(curYaw),cp=Math.cos(curPitch),sp=Math.sin(curPitch);
+ const cr=Math.cos(curRoll),sr=Math.sin(curRoll),cb=Math.cos(curBank),sb=Math.sin(curBank);
+ const axis=(x,y,z)=>{
+  const wing=cb*y-sb*z,up=sb*y+cb*z;
+  const a=x*cy-wing*sy,b=x*sy+wing*cy,h=a*sr+up*cr;
+  return [a*cr-up*sr,-b*sp-h*cp,b*cp-h*sp];
  };
+ return [...axis(1,0,0),...axis(0,1,0),...axis(0,0,1)];
+}
 
- const cx0=w*.51,cy0=h*.51;
- const sc=Math.min(w*.44,h*.56);
- const camDist=3.2;
+function heroInk(x,y){
+ const edge=Math.min(x,jetW-x,y,jetH-y);
+ const dx=(x-heroBox.cx)/heroBox.sc,dy=(y-heroBox.cy)/heroBox.sc;
+ return phase(1,Math.min(54,heroBox.sc*.23),edge)*(1-phase(1.32,4.8,dx*dx+dy*dy*1.42))*labelInk(heroBox.zones,x,y);
+}
 
- // Subtle Delos 3D equatorial azimuth compass ring
- ctx.fillStyle=light?'rgba(32,40,57,.22)':'rgba(255,255,255,.16)';
- for(let k=0;k<96;k++){
-  const a=k/96*TAU;
-  const [rx,ry,rz]=project3D(Math.cos(a)*1.17,Math.sin(a)*1.17,-.22);
-  const ps=camDist/(camDist+rz);
-  const sx=cx0+rx*sc*ps,sy=cy0+ry*sc*ps;
-  const gx=Math.floor(sx/pitch)*pitch,gy=Math.floor(sy/pitch)*pitch;
-  const sz=(k%12===0)?dot*.95:dot*.48;
-  ctx.fillRect(gx,gy,sz,sz);
+function drawHero(){
+ if(!jet||!ctx||!heroBox||view.hidden||!heroVisible||soloFlight)return;
+ const {cx,cy,sc,small}=heroBox;
+ const light=pref.theme==='light',pal=light?PAL_LIGHT:PAL_DARK;
+ ctx.clearRect(0,0,jetW,jetH);
+ const pitch=small?1.65:2,dot=pitch*.78;
+ const cols=Math.ceil(jetW/pitch),rows=Math.ceil(jetH/pitch);
+ heroLat.ensure(cols,rows);heroLat.begin();
+ if(heroBox.ink.length!==cols*rows)heroBox.ink=new Uint8Array(cols*rows);
+ const m=heroMatrix(),camDist=3.65;
+ const pts=heroCloudAt(elapsed-morphStart);
+ const spin=elapsed*13,cs=Math.cos(spin),ss=Math.sin(spin),blade=[0,0];
+ const hover=heroPtr&&hoverLight>.01&&!dragOn&&!pref.paused;
+ // Faint azimuth graduations move through the same projection as the model.
+ ctx.fillStyle=light?'#303e54':'#fcfcfc';
+ for(let k=0;k<120;k++){
+  const a=k/120*TAU,x=Math.cos(a)*1.15,y=Math.sin(a)*1.15,z=-.19;
+  const rz=m[2]*x+m[5]*y+m[8]*z,ps=sc*camDist/(camDist+rz);
+  const sx=cx+(m[0]*x+m[3]*y+m[6]*z)*ps,sy=cy+(m[1]*x+m[4]*y+m[7]*z)*ps;
+  ctx.globalAlpha=(.17-.055*rz)*heroInk(sx,sy);
+  const sz=k%10===0?1.9:1.05;
+  ctx.fillRect(sx,sy,sz,sz);
  }
-
- const mT=elapsed-morphStart;
- const morphing=mT>=0&&mT<MORPH_DUR;
- const specTo=FLEET_TYPES[pref.heroIdx%FLEET_TYPES.length];
- const ptsTo=HERO_CLOUDS[specTo.id];
- const ptsFrom=morphing?HERO_CLOUDS[FLEET_TYPES[morphFrom%FLEET_TYPES.length].id]:ptsTo;
- const nTo=ptsTo.length>>3,nFrom=ptsFrom.length>>3,nPts=morphing?Math.max(nTo,nFrom):nTo;
- const spin=elapsed*18,cs=Math.cos(spin),ss=Math.sin(spin);
- const lx=.42,ly=-.60,lz=-.68;
-
- for(let i=0;i<nPts;i++){
-  const iTo=(i%nTo)*8,iFr=(i%nFrom)*8;
-  let x=ptsTo[iTo],y=ptsTo[iTo+1],z=ptsTo[iTo+2];
-  let nx=ptsTo[iTo+3],ny=ptsTo[iTo+4],nz=ptsTo[iTo+5],baseS=ptsTo[iTo+6],part=ptsTo[iTo+7];
-  if(part===5&&!morphing){
-   const cyP=Math.abs(y)>.18?(y>0?.30:-.30):0,czP=Math.abs(y)>.18?.055:-.01;
-   const dy=y-cyP,dz=z-czP;
-   y=cyP+dy*cs-dz*ss;z=czP+dy*ss+dz*cs;
+ for(let i=0;i<pts.length;i+=8){
+  const x=pts[i],nx=pts[i+3],ny=pts[i+4],nz=pts[i+5],base=pts[i+6],part=pts[i+7];
+  let y=pts[i+1],z=pts[i+2];
+  if(part>=5&&part<=7){
+   rotateProp(pts,i,part,cs,ss,blade);y=blade[0];z=blade[1];
   }
-  let extraLum=0;
-  if(morphing){
-   const k=Math.max(0,Math.min(1,(mT-swDelay[i%SWIRL_N])/(MORPH_DUR-.26)));
-   const s=k*k*(3-2*k),arc=4*s*(1-s),ang=swOrb[i%SWIRL_N]+2.9*s,rad=swRad[i%SWIRL_N]*arc;
-   x=ptsFrom[iFr]+(x-ptsFrom[iFr])*s+Math.cos(ang)*rad;
-   y=ptsFrom[iFr+1]+(y-ptsFrom[iFr+1])*s+Math.sin(ang)*rad;
-   z=ptsFrom[iFr+2]+(z-ptsFrom[iFr+2])*s+.28*Math.sin(ang*1.7)*arc;
-   extraLum=.45*arc;
-  }
-  const [rx,ry,rz]=project3D(x,y,z);
-  const [rnx,rny,rnz]=project3D(nx,ny,nz);
-  const ps=camDist/(camDist+rz);
-  let sx=cx0+rx*sc*ps,sy=cy0+ry*sc*ps;
-  let pushL=0;
-  if(heroPtr&&!dragOn&&!pref.paused){
-   const dx=sx-heroPtr[0],dy=sy-heroPtr[1],dist=Math.hypot(dx,dy);
-   if(dist<54&&dist>.5){
-    const f=(1-dist/54)*(1-dist/54);
-    sx+=dx/dist*f*8;sy+=dy/dist*f*8;pushL=f*.36;
+  const wave=part<0?-part:0;
+  // Thin the translucent, expanded middle of the swirl only. Every vertex
+  // returns to its original grid cell at both ends of the transition.
+  const weight=wave>0?phase(.65*wave-.09,.65*wave,swKeep[i>>3]):1;
+  if(!weight)continue;
+  const rx=m[0]*x+m[3]*y+m[6]*z,ry=m[1]*x+m[4]*y+m[7]*z,rz=m[2]*x+m[5]*y+m[8]*z;
+  const ps=sc*camDist/(camDist+rz);
+  let sx=cx+rx*ps,sy=cy+ry*ps;
+  let halo=0;
+  if(hover){
+   const dx=sx-heroPtr[0],dy=sy-heroPtr[1],r2=dx*dx+dy*dy;
+   if(r2<4900){
+    const f=(1-r2/4900)**2*hoverLight;
+    sx+=dx*f*.18;sy+=dy*f*.18;halo=f*.34;
    }
   }
-  // Lean, high-contrast Delos "骨感" chiaroscuro: sharp rim & structural ribs + deep shadow falloff
-  const diff=Math.pow(Math.max(0,rnx*lx+rny*ly+rnz*lz),1.28);
-  const rim=Math.pow(1-Math.min(1,Math.abs(rnz)),2.5);
-  const edgeBoost=baseS>1.08?.22:0;
-  const depthCue=Math.max(.28,Math.min(1.08,1.04-rz*.35));
-  const sweep=Math.pow(.5+.5*Math.cos((rx*.9+ry*.52)*4.2-2.4*elapsed),3);
-  const lum=Math.min(1,(.07+.70*diff+.30*rim+.16*sweep+edgeBoost)*Math.min(1.18,baseS)*depthCue+extraLum+pushL);
+  const ax=m[0]*nx+m[3]*ny+m[6]*nz,ay=m[1]*nx+m[4]*ny+m[7]*nz,az=m[2]*nx+m[5]*ny+m[8]*nz;
+  const diff=Math.max(0,ax*.39-ay*.61-az*.69);
+  const rim=1-Math.abs(az);
+  const edge=base>1.08?.26+.56*(base-1.08):0;
+  const depth=Math.max(.42,Math.min(1.14,1-rz*.34));
+  const gleam=.5+.5*Math.cos((rx*.9+ry*.52)*4.2-1.72*elapsed);
+  const lightness=(.16+.72*diff+.28*rim*rim+.14*gleam**3)*Math.min(1.17,base)+edge;
+  const lum=weight*Math.min(1,(lightness*depth)+wave*.28+halo);
   heroLat.plot(Math.floor(sx/pitch),Math.floor(sy/pitch),rz,lum);
  }
 
- const count=heroLat.dirtyLen;
- let lastShade=-1;
- for(let k=0;k<count;k++){
-  const idx=heroLat.dirty[k];
-  const gx=idx%cols,gy=(idx/cols)|0;
-  const l=heroLat.lum[idx];
-  const bayer=BAYER[((gy&3)<<2)|(gx&3)];
-  // Delos engraved halftone stipple on shadowed facets; razor-sharp dense square lattice on lit bones & edges
-  if(l<.76&&l*1.32<bayer)continue;
+ for(let k=0;k<heroLat.dirtyLen;k++){
+  const idx=heroLat.dirty[k],gx=idx%cols,gy=(idx/cols)|0,l=heroLat.lum[idx];
+  if(l<.72&&.06+l*1.35<BAYER[((gy&3)<<2)|(gx&3)])continue;
+  const x=gx*pitch,y=gy*pitch;
+  const alpha=(heroBox.ink[idx]||=1+Math.round(heroInk(x,y)*20))-1;
+  if(alpha===0)continue;
   const shade=Math.min(64,Math.max(9,Math.round(l*64)));
-  if(shade!==lastShade){ctx.fillStyle=pal[shade];lastShade=shade}
-  ctx.fillRect(gx*pitch,gy*pitch,dot,dot);
+  heroLat.enqueue(idx,alpha,shade);
  }
+ heroLat.paint(ctx,pal,pitch,dot,1,'halftone');
 }
 
-// ═══════════════ 3. LIFECYCLE, THEME & CONTROLS ═══════════════
 function fitSky(){
+ const resized=skyW!==innerWidth||skyH!==innerHeight;
  skyDpr=Math.min(2,devicePixelRatio||1);
  skyW=Math.max(1,innerWidth);skyH=Math.max(1,innerHeight);
  sky.width=Math.round(skyW*skyDpr);sky.height=Math.round(skyH*skyDpr);
  pen.setTransform(skyDpr,0,0,skyDpr,0,0);
- if(!airDust.length)seedDust();
+ focal=Math.max(510,skyW*.84,skyH*.95);
+ unit=Math.max(46,Math.min(152,skyH*.134,skyW*.152));
+ if(resized||!airDust.length)seedDust();
  if(!planes.length)buildFleet(pref.roster,6);
+ else if(resized)for(const p of planes){p.trail.length=0;positionPlane(p)}
 }
 
 function applyTheme(theme){
@@ -1674,8 +1888,8 @@ function animate(now){
  const dt=rawDt*pref.speed;
  acc+=dt;
  let steps=0;
- while(acc>=STEP&&steps<4){stepFleet(STEP);acc-=STEP;steps++}
- if(steps===4)acc=0;
+ while(acc>=STEP&&steps<10){stepFleet(STEP);acc-=STEP;steps++}
+ if(steps===10)acc=0;
  stepHeroAngles(dt,now*.001);
  drawSky();drawHero();
  if(!pref.paused&&!document.hidden)frameId=requestAnimationFrame(animate);
@@ -1727,6 +1941,21 @@ addEventListener('pointerdown',e=>{
  pulses.push({x:e.clientX,y:e.clientY,age:0});if(pref.paused)drawSky();
 },{passive:true});
 
+function toggleFlightMode(){
+ soloFlight=!soloFlight;
+ document.documentElement.classList.toggle('flight-view',soloFlight);
+ $('#motionSettings').hidden=true;drawerOpen(false);
+ const btn=$('#showFlight');
+ btn.setAttribute('aria-pressed',String(soloFlight));
+ btn.setAttribute('aria-label',soloFlight?'返回复习':'只看飞行');
+ btn.title=soloFlight?'返回复习 · Échap (Esc)':'只看飞行 · Plein ciel';
+ skyPtr.active=false;
+ fitSky();setupJet();
+}
+$('#showFlight').onclick=toggleFlightMode;
+addEventListener('keydown',e=>{
+ if(soloFlight&&e.key==='Escape'&&!e.repeat)toggleFlightMode();
+});
 document.addEventListener('visibilitychange',updateMotion);
 addEventListener('resize',()=>{fitSky();setupJet()});
 
