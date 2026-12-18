@@ -4,8 +4,9 @@
 - **Companion Courses**: [Meteorology · 气象学](https://n1cola5f.github.io/meteorology-review/) · [Digital Electronics · 数字电子学](https://n1cola5f.github.io/digital-electronics-review/) · [AeroNav · 航空导航](https://n1cola5f.github.io/aeronav-review/)
 
 ## Highlights
-- **严格回归课件官方法语措辞（中文 / Français / 中法对照）**：全站围绕 ZFAI P2023 法语授课讲义编写，支持一键切换中文、法语原词精讲与中法对照阅读（含 42 组双语自测问答与 37 条核心法中术语速记），中文采用思源宋体子集，法文与数字采用 Times New Roman，数学公式采用全离线 KaTeX
-- **黑白点阵工程视觉 + 经典复习骨架**：延续《气象学》《数字电子学》顶栏、非挤动悬浮目录与中心阅读列，结合 Delos 风格黑白点阵主视觉（由第一讲第 4 页飞机剖面图生成交互点阵），并支持浅色中/法/对照打印提纲
-- **102 页原始法语 PDF 全覆盖与原页溯源**：逐页覆盖 `Cours 1`（Les Ordres de Grandeurs，33 页）、`Cours 2`（Les Catégories，31 页）、`Cours 3`（Dessiner un Avion，31 页）与 `TD 1–4`（7 页），内置离线原页弹窗缩放浏览与讲义疑似笔误/口径对照表
-- **四份 TD 全 54 子问独立核验**：完整保留法语原题干，支持「隐藏中文线索」纯法语刷题与错题本筛选；涵盖 `Altimétrie`（FL 90/400 跨层与固定 FL 下 ISA+10）、`Anémométrie`（Nabucco 甲烷 31 bcm/y 双口径与 `A.4bis`）、`Vitesses`（顺风 5 kt 失速陷阱与 30 组 `CAS − EAS` 误差表）与 `Mission`（布雷盖-勒迪克四策略对比与 `FL 350 / M 0.78` 双边界受限最优解）
-- **7 组实时交互实验**：`Altitude pression`、`Pression totale et débit`、`Vitesses air et décrochage`、`Croisière et distance franchissable`、`Estimation itérative de m₀`、`Turbulence de sillage (WTC)` 与 `Géométrie de la voilure`（CAM），联动滑杆、预设、曲线与边界超限提示
+- **3D 飞机粒子机队背景 + 可旋转 3D 点阵主视觉（Delos 整数晶格 + Character-Ocean 架构）**：
+  - 全屏背景由 6 类 3D 飞机粒子模型（双发涡扇、四发宽体、支线涡桨、后置公务机、三角翼超声速、轻型通航）在三维空间自主盘旋、压坡度转弯与爬升穿梭，留有翼尖凝结尾迹（sillage）并支持鼠标气流交互与点击脉冲；右下角支持切换渲染纹理（Delos 点阵 / 微点云 / ASCII / 几何微符）、编队筛选、速度/亮度与增派飞机。
+  - 首页主视觉为 Z-Buffer + 4×4 Bayer 抖动的 Delos 风格可旋转 3D 飞机点阵模型，支持拖拽任意角度旋转，点击触发粒子旋涡重组并在 6 类典型机型间切换。
+- **双主题无缝切换（深色 Delos 黑白 / 浅色《数字电子学》学术纸面）**：右下角太阳/月亮按钮一键切换深色纯黑点阵与暖色古典学术纸面（`#f8f4e9` 纸面 + `#202839` 顶栏 + 墨色 3D 飞机点阵与自适应矢量图表）。
+- **严格回归课件官方法语措辞（中文 / Français / 中法对照）**：三讲 42 组主题卡与自测问答全部回归 ZFAI P2023 课件官方法语，配 37 条官方法语核心术语速记，中文使用思源宋体裁剪子集，法文与数字使用 Times New Roman，数学公式使用离线 KaTeX。
+- **102 页原始法语 PDF 全覆盖 + TD 1–4 全 54 子问独立核验 + 7 组实时交互实验**：覆盖全部 7 份原件，内置原页弹窗缩放、讲义疑似笔误核对、隐藏中文线索纯法语刷题与错题本。
